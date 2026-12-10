@@ -1,0 +1,1 @@
+echo "vscode's git can work"
